@@ -2,6 +2,10 @@
 
 [English](README.md) | 繁體中文
 
+**▶ 示範影片（2 分鐘）：** https://youtu.be/dmiw6MDJ6LU
+
+[![Ghost Hands 在 Lens Studio 預覽中：淡藍色示範手把繩頭從小圈下方往上穿](docs/screenshot.png)](https://youtu.be/dmiw6MDJ6LU)
+
 Ghost Hands 是一個 SPECS Lens，把稱人結（bowline）拆成幾個小步驟來教。淡藍色的示範手會出現在你的繩子正上方，
 就在你自己的手會在的位置，而且是從你自己的視角看過去，用 2–3 秒的循環示範下一個動作，然後停下來等你。
 你的繩頭會發光，一條虛線告訴你要往哪裡走，你捏住繩頭沿著虛線拖過去，自己完成這個動作。
